@@ -1,5 +1,6 @@
 Welcome to the bowline wiki!
 
-The bowline repository shows examples of using the Mariner toolkit to create RPM packages that conform to the Mariner distribution. It uses the kernel-rt package as an example.
+The bowline repository is an example of a Derivative build of Mariner.
 
-This repository also includes an example of mastering an ISO image using the Mariner toolkit.
+It uses the CBL-Mariner toolkit to create RPM packages that conform to the CBL-Mariner Linux distribution. It also uses the toolkit to create an ISO image.
+
