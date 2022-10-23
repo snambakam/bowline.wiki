@@ -4,3 +4,8 @@ The bowline repository is an example of a Derivative build of Mariner.
 
 It uses the CBL-Mariner toolkit to create RPM packages that conform to the CBL-Mariner Linux distribution. It also uses the toolkit to create an ISO image.
 
+## How to build?
+
+1. [Create a Build Host and prepare the build environment](https://github.com/snambakam/bowline/wiki/Bowline-build-environment)
+2. Clone the bowline repository on the Build Host
+3. Execute the build.sh script with the relevant arguments
