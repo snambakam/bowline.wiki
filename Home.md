@@ -9,3 +9,7 @@ It uses the CBL-Mariner toolkit to create RPM packages that conform to the CBL-M
 1. [Create a Build Host and prepare the build environment](https://github.com/snambakam/bowline/wiki/Bowline-build-environment)
 2. Clone the bowline repository on the Build Host
 3. Execute the build.sh script with the relevant arguments
+
+## References
+
+* [Mariner Toolkit](https://github.com/microsoft/CBL-Mariner/tree/main/toolkit/docs)
